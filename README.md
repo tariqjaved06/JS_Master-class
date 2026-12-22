@@ -1,28 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=600&height=60&lines=JavaScript+Masterclass+%F0%9F%9A%80;From+Zero+to+Advanced+JavaScript;Handwritten.+Practiced.+Understood." alt="Typing SVG" />
+# JavaScript Masterclass
 
-<br>
+Topic-by-topic JavaScript practice, from language fundamentals to ES6 and browser behavior.
 
-**A personal JavaScript learning repository documenting my journey from the absolute basics all the way to DOM manipulation and beyond.**
-Every file here represents a concept I studied, practiced, and understood.
-
-<br>
-
-![Status](https://img.shields.io/badge/status-actively%20learning-brightgreen?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/tariqjaved06/JS_Master-class?style=for-the-badge&color=F7DF1E&labelColor=1a1a1a)
-![Forks](https://img.shields.io/github/forks/tariqjaved06/JS_Master-class?style=for-the-badge&color=F7DF1E&labelColor=1a1a1a)
-![License](https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge&labelColor=1a1a1a)
-![Last Commit](https://img.shields.io/github/last-commit/tariqjaved06/JS_Master-class?style=for-the-badge&color=F7DF1E&labelColor=1a1a1a)
-![Visitors](https://komarev.com/ghpvc/?username=tariqjaved06-jsmasterclass&style=for-the-badge&color=F7DF1E&labelColor=1a1a1a&label=VISITORS)
+<sub>JavaScript · ES6 · Browser fundamentals</sub>
 
 </div>
 
-<br>
+## At a glance
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1a1a&height=100&section=header" width="100%"/>
-
----
+| Area | Details |
+| --- | --- |
+| Core concepts | Review [arrays](Arrays/) and [functions](Functions/). |
+| Language behavior | Explore [ES6 additions](ES6%28Additions%29/) and [scoping, hoisting, and this](Behind%20the%20Scenes/). |
 
 ## 🗺️ Learning Roadmap
 
